@@ -6,11 +6,11 @@
 ## Features 
 * Send emails from a process (e.g. workflow, action) based on an Email Template with dynamic fields.
 * **Email Templates for custom entities with dynamic fields**. 
->Dynamics fields can contain any type of attribute (e.g. Text, Numeric, Lookup, DateTime, etc)
+* Dynamics fields can contain any type of attribute (e.g. Text, Numeric, Lookup, DateTime, etc)
 
->**Lookup dynamics fields** can have **any level of relationship levels** (e.g. Opportunity => Customer Contact => Parent Company)
+* **Lookup dynamics fields** can have **any level of relationship levels** (e.g. Opportunity => Customer Contact => Parent Company)
 
->Ability to apply **formats on dynamic fields** using *ToString* function (e.g. Money with 2 decimals, UK Date Time format)
+* Ability to apply **formats on dynamic fields** using *ToString* function (e.g. Money with 2 decimals, UK Date Time format)
 
 * Ability to **reuse attachments from different templates** (e.g. Two different emails with attachments will use the same physical file)
 >Reduce storage
