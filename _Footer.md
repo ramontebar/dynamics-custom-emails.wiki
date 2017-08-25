@@ -1,1 +1,1 @@
-**Dynamics Custom Emails - A Dynamics 365 utility**
+**Dynamics Custom Emails - A Dynamics 365 (CRM) utility**
