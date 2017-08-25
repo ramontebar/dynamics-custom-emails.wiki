@@ -26,7 +26,7 @@
 * Dynamics 365 (8.2)
 
 ## Development
-Learn how this utility has been developed in the Development page. This will also help you to work with the code and collaborate with this community project.
+Learn how this utility has been developed in the [Development page](https://github.com/rtebar/dynamics-custom-emails/wiki/Development). This will also help you to work with the code and collaborate with this community project.
 
 ## Quick Sample
 See below a quick example to understand the potential of this utility.
