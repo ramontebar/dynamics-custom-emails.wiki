@@ -17,19 +17,20 @@
 
 >Dynamics 365 (CRM) only allows to reuse attachments using bulk emails where files must be attached to the same template.
 
-## Microsoft Dynamics 365 (CRM) supported deployments and installation
+## Microsoft Dynamics 365 (CRM) supported deployments
 * Online
 * On-premise
-
-This extension is a simple Dynamics 365 (CRM) solution which can be installed following the standard import process. ([See MSDN](https://msdn.microsoft.com/en-us/library/gg309325.aspx#BKMK_InstallManagedSolution)). The solutions have been released as unmanaged, so you can customise them or covert them to managed if you want. In the **[Releases](https://github.com/rtebar/dynamics-custom-emails/releases)** section you will find basically two packages:
-* DXTools Custom Emails: main solution with all functionality
-* DXTools Custom Emails Sample: simple sample solution to show how to use the expected functionality
 
 ## Microsoft Dynamics 365 (CRM) supported versions
 * Dynamics 365 (8.2) - Latest release available
 * CRM 2013, 2015, 2016
 
-## How to ... create your first email!
+## Installation
+This extension is a simple Dynamics 365 (CRM) solution which can be installed following the standard import process. ([See MSDN](https://msdn.microsoft.com/en-us/library/gg309325.aspx#BKMK_InstallManagedSolution)). The solutions have been released as unmanaged, so you can customise them or covert them to managed if you want. In the **[Releases](https://github.com/rtebar/dynamics-custom-emails/releases)** section you will find basically two packages:
+* DXTools Custom Emails: main solution with all functionality
+* DXTools Custom Emails Sample: simple sample solution to show how to use the expected functionality
+
+## How to create your first email!
 Learn step by step how to create and send your first custom email in the [following section](https://github.com/rtebar/dynamics-custom-emails/wiki/How-to-send-your-first-email).
 
 ## Development
