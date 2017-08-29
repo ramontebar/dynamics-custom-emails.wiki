@@ -2,11 +2,11 @@ This page describes step by step how to create and send your first custom email.
 
 [1. Create a new custom template](/rtebar/dynamics-custom-emails/wiki/How-to-send-your-first-email#1-create-a-new-custom-template)
 
-[2. Send an email using your new custom template](/rtebar/dynamics-custom-emails/wiki/How-to-send-your-first-email#2-send-email)
+[2. Send an email using your new custom template](/rtebar/dynamics-custom-emails/wiki/How-to-send-your-first-email#2-Send-an-email-using-your-new-custom-template)
 
 >The next documentation is based on the solution sample **DXTools Custom Emails Sample**, which can be found in the **[Releases](https://github.com/rtebar/dynamics-custom-emails/releases)** section.
 
-# [[1. Create a new custom template|1-create-custom-template]]
+# 1. Create a new custom template
 Create a new Global Email Template. Out of the box, this template is not linked to any CRM entity, so that initially you can only used users dynamics attributes.
 
 ![Dynamics Global Email Template option](https://ramontebar.files.wordpress.com/2017/08/dxtools-crm-global-template.png)
@@ -27,7 +27,7 @@ As part of the template, it is a good practice to attach the files you will send
 
 ![Dynamics Global Email Template attachments](https://ramontebar.files.wordpress.com/2017/08/dxtools-sample-payment-template-attachments.jpg)
 
-# [[2. Send an email using your new custom template|2-send-email]]
+# 2. Send an email using your new custom template
 You have a couple of options to send your custom email, choose the one that fits better in your development:
 
 ## 2.1 Using our Custom Workflow Activity "Create Custom Email"
