@@ -1,3 +1,5 @@
+This page describes how the solution was developed and what utilities were used.
+
 The current Dynamics 365 (CRM) utility has been developed using the next tools:
 * [Microsoft Visual Studio 2017](https://www.visualstudio.com/)
 * [Dynamics 365 Developer Toolkit](https://marketplace.visualstudio.com/items?itemName=DynamicsCRMPG.MicrosoftDynamicsCRMDeveloperToolkit)
