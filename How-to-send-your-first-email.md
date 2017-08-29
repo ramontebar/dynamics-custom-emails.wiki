@@ -2,7 +2,7 @@ This page describes step by step how to create and send your first custom email.
 
 [1. Create a new custom template](/rtebar/dynamics-custom-emails/wiki/How-to-send-your-first-email#1-create-a-new-custom-template)
 
-[2. Send an email using your new custom template](/rtebar/dynamics-custom-emails/wiki/How-to-send-your-first-email#2-Send-an-email-using-your-new-custom-template)
+[2. Send an email using your new custom template](/rtebar/dynamics-custom-emails/wiki/How-to-send-your-first-email#2-send-an-email-using-your-new-custom-template)
 
 >The next documentation is based on the solution sample **DXTools Custom Emails Sample**, which can be found in the **[Releases](https://github.com/rtebar/dynamics-custom-emails/releases)** section.
 
