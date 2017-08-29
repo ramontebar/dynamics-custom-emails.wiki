@@ -17,18 +17,25 @@
 
 >Dynamics 365 (CRM) only allows to reuse attachments using bulk emails where files must be attached to the same template.
 
-## Microsoft Dynamics CRM supported deployments
+## Microsoft Dynamics 365 (CRM) supported deployments and installation
 * Online
 * On-premise
 
-## Microsoft Dynamics CRM supported versions
+This extension is a simple Dynamics 365 (CRM) solution which can be installed following the standard import process. ([See MSDN](https://msdn.microsoft.com/en-us/library/gg309325.aspx#BKMK_InstallManagedSolution)). The solutions have been released as unmanaged, so you can customise them or covert them to managed if you want. In the **[Releases](https://github.com/rtebar/dynamics-custom-emails/releases)** section you will find basically two packages:
+* DXTools Custom Emails: main solution with all functionality
+* DXTools Custom Emails Sample: simple sample solution to show how to use the expected functionality
+
+## Microsoft Dynamics 365 (CRM) supported versions
+* Dynamics 365 (8.2) - Latest release available
 * CRM 2013, 2015, 2016
-* Dynamics 365 (8.2)
+
+## How to ... create your first email!
+Learn step by step how to create and send your first custom email in the [following section](https://github.com/rtebar/dynamics-custom-emails/wiki/How-to-send-your-first-email).
 
 ## Development
 Learn how this utility has been developed in the [Development page](https://github.com/rtebar/dynamics-custom-emails/wiki/Development). This will also help you to work with the code and collaborate with this community project.
 
-## Email Sample
+## Quick Sample
 See below a quick example to understand the potential of this utility.
 ### Email Template
 ![Email Template Image](https://ramontebar.files.wordpress.com/2017/08/dxtools-sample-payment-email-template-20141219.png)
