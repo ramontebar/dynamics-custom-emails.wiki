@@ -1,6 +1,6 @@
 This page describes step by step how to create and send your first custom email. Basically there are just 2 simple things to do:
 
-[1. Create a new custom template](1-create-custom-template)
+[1. Create a new custom template](#1-create-custom-template)
 
 [2. Send an email using your new custom template]
 
