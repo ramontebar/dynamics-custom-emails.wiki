@@ -16,7 +16,11 @@ To test the code here developed, we have used the testing framework xRM Test Fra
 * [Microsoft Fakes](https://msdn.microsoft.com/en-us/library/hh549175.aspx)
 * [MOQ](https://github.com/Moq/moq4/wiki/Quickstart)
 
-If you download the code and you get the following error "Unable to load odbcji32.dll" running some of the unit tests using the ODBC data driver, just install this [Access component](https://www.microsoft.com/en-us/download/details.aspx?id=13255).
+Currently the solution has been tested with more than 35 programmatically tests, including unit tests and integration tests. So every time a new change is added, these tests are run again and they make sure nothing else breaks.
+
+![Programmatically Tests](https://ramontebar.files.wordpress.com/2017/08/ramontebar_blog_update_custom_emails_vs2017_v2.png)
+
+>If you download the code and you get the following error "Unable to load odbcji32.dll" running some of the unit tests using the ODBC data driver, just install this [Access component](https://www.microsoft.com/en-us/download/details.aspx?id=13255).
 
 ## [Json.NET](https://www.newtonsoft.com/json)
 The code has a reference to the library **Json.NET**, which allows to serialise the parameters that can be passed to the email that is going to be generated. 
