@@ -16,7 +16,7 @@ To test the code here developed, we have used the testing framework xRM Test Fra
 * [Microsoft Fakes](https://msdn.microsoft.com/en-us/library/hh549175.aspx)
 * [MOQ](https://github.com/Moq/moq4/wiki/Quickstart)
 
-Currently the solution has been tested with more than 35 programmatically tests, including unit tests and integration tests. So every time a new change is added, these tests are run again and they make sure nothing else breaks.
+Currently the solution has been tested with more than 35 programmatic tests, including unit tests and integration tests. So every time a new change is added, these tests are run again and they make sure nothing else breaks.
 
 ![Programmatically Tests](https://ramontebar.files.wordpress.com/2017/08/ramontebar_blog_update_custom_emails_vs2017_v2.png)
 
